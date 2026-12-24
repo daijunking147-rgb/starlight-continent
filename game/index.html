@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>星辉大陆 · Starlight Continent</title>
+<style>
+  html, body {
+    margin: 0; height: 100%; overflow: hidden;
+    background: linear-gradient(160deg, #173a4d, #0e2434);
+    display: grid; place-items: center;
+    font-family: system-ui, "PingFang SC", "Microsoft YaHei", sans-serif;
+  }
+  canvas {
+    border-radius: 14px;
+    box-shadow: 0 24px 70px rgba(0, 0, 0, 0.55);
+    background: #79b96f;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="800" aria-label="星辉大陆开放世界游戏"></canvas>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
