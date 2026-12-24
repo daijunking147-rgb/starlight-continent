@@ -1,0 +1,8 @@
+{
+  "screenshots": [
+    { "file": "screenshots/01-plaza.jpg", "url": "game/index.html?shot=plaza", "size": "1280x800" },
+    { "file": "screenshots/02-lighthouse.jpg", "url": "game/index.html?shot=lighthouse", "size": "1280x800" },
+    { "file": "screenshots/03-windmill.jpg", "url": "game/index.html?shot=windmill", "size": "1280x800" },
+    { "file": "screenshots/04-temple.jpg", "url": "game/index.html?shot=temple", "size": "1280x800" }
+  ]
+}
