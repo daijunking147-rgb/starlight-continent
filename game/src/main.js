@@ -21,6 +21,11 @@ resize();
 const params = new URLSearchParams(location.search);
 const scene = SHOT_SCENES[params.get("shot")] ?? null;
 const state = createState(scene);
+document.title = "星辉大陆 Starlight Continent";
+if (!scene) {
+  // Opening hint: point a new player at the golden route and the first quest giver.
+  state.toast = { text: "沿金色路线出发，先去广场找守望者聊聊", until: performance.now() + 6000 };
+}
 if (scene) {
   // Screenshot scenes start with the matching shards already collected.
   for (let i = 0; i < scene.shards; i++) state.shardsTaken.add(i);
